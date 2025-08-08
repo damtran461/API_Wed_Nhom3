@@ -1,0 +1,6 @@
+D:\thuctap\WeatherApi\obj\Debug\net6.0\rpswa.dswa.cache.json
+D:\thuctap\WeatherApi\obj\Debug\net6.0\WeatherApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\thuctap\WeatherApi\obj\Debug\net6.0\WeatherApi.AssemblyInfoInputs.cache
+D:\thuctap\WeatherApi\obj\Debug\net6.0\WeatherApi.AssemblyInfo.cs
+D:\thuctap\WeatherApi\obj\Debug\net6.0\WeatherApi.csproj.CoreCompileInputs.cache
+D:\thuctap\WeatherApi\obj\Debug\net6.0\WeatherApi.MvcApplicationPartsAssemblyInfo.cache
